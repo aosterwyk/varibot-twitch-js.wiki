@@ -1,4 +1,3 @@
-Welcome to the varibot-twitch-js wiki!
 
-fg
-bfgbdfgbfgbfgdbdfgbgbdfgbdfg
+* [Commands](Commands)
+* [Settings](Settings) 
