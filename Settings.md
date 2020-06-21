@@ -30,7 +30,7 @@ Private key used for Google Sheets.
 
 Required: No
 
-## **Completed games spreadsheet ID**
+### **Completed games spreadsheet ID**
 
 Spreadsheet ID of the completed games spreadsheet. This can be found in the spreadsheet's URL after `/spreadsheets/d/` (`https://docs.google.com/spreadsheets/d/<spreadsheet ID>/`).
 
@@ -38,7 +38,7 @@ Example: In the url `https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mB
 
 Required: No
 
-## **Completed games spreadsheet worksheet ID**
+### **Completed games spreadsheet worksheet ID**
 
 Worksheet ID of spreadsheet. This can be found in the URL after the spreadsheet ID (`https://docs.google.com/spreadsheets/d/<spreadsheet ID>/edit#gid=<worksheet ID>`) when viewing the worksheet.
 
@@ -46,7 +46,7 @@ Example: In the url `https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mB
 
 Required: No
 
-## **Beat game sound**
+### **Beat game sound**
 
 Sound to play after running the [!beat] command. 
 
