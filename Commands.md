@@ -1,6 +1,6 @@
 There are a few built-in commands.
 
-### **Shuffle** (!shuffle)
+### **Shuffle**
 Usage: !shuffle
 
 Description: Picks a random game from the [owned games spreadsheet].
