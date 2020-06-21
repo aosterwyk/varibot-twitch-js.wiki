@@ -1,39 +1,39 @@
 There are a few built-in commands.
 
 ### **Shuffle**
-Usage: !shuffle
-
 Picks a random game from the [owned games spreadsheet].
+
+Usage: !shuffle
 
 Required Settings: [Google Sheets Client Email], [Google Sheets private key], [Owned games spreadsheet ID]
 
 ### **List**
-Usage: !list 
-
 Sends a link to the [completed games spreadsheet] in chat.
+
+Usage: !list 
 
 Required Settings: [Google Sheets Client Email], [Google Sheets private key], [Completed games spreadsheet ID], [Completed games spreadsheet worksheet ID]
 
 Optional: [Beat game sound]
 
 ### **Mutli** 
-Usage: !multi
-
 Creates a multi stream link based on your stream's title. Your title must contain `!multi` and `@<username>` (`ex: "co-op with @varixx (!multi)`) to create the link. This will work for up to 8 total (including yours) streams but you'll probably run out of title space first.  
+
+Usage: !multi
 
 Required Settings: No additional required settings.
 
 ###  **Beat**
-Usage: !beat <comment (optional)> 
-
 Adds the channel's current game to the [completed games spreadsheet]. If a comment is added after the command it will be added to the notes section of the row. 
+
+Usage: !beat <comment (optional)> 
 
 Required Settings: [Google Sheets Client Email], [Google Sheets private key], [Completed games spreadsheet ID], [Completed games spreadsheet worksheet ID]
 
 ### **Radio**
-Usage: !radio
-
 Picks a random radio station if the channel's current game is set to a Grand Theft Auto game and sends that station to chat. This does not send any input to the game. 
+
+Usage: !radio
 
 Required Settings: No additional required settings.
 
