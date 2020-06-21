@@ -52,4 +52,4 @@ Sound to play after running the [!beat] command.
 
 Required: No
 
-[!beat]:(Commands#beat)
+[!beat]:Commands#beat
