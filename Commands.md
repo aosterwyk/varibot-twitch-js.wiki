@@ -37,10 +37,10 @@ Description: Picks a random radio station if the channel's current game is set t
 
 Required Settings: No additional required settings.
 
-[owned games spreadsheet]:(link)
-[Google Sheets Client Email]:(link)
-[Google Sheets private key]:(link)
-[Owned games spreadsheet ID]:(link)
-[completed games spreadsheet]:(link)
-[Completed games spreadsheet worksheet ID]:(link)
-[Beat game sound]:(link)
+[owned games spreadsheet]:Settings
+[Google Sheets Client Email]:Settings#google-sheets-client-email
+[Google Sheets private key]:Settings#google-sheets-private-key
+[Owned games spreadsheet ID]:Settings#owned-games-spreadsheet-id
+[completed games spreadsheet]:Settings#completed-games-spreadsheet
+[Completed games spreadsheet worksheet ID]:Settings#completed-games-spreadsheet-worksheet-id
+[Beat game sound]:Settings#beat-game-sound
