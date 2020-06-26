@@ -1,4 +1,14 @@
-Description of bot settings.
+# Basic setup
+
+The DB file will not exist on first launch. If the DB file does not exist the bot will start on the settings page.
+- Click the **Get Token** button on the top of the settings page. Log into twitch and authorize the bot if prompted. 
+- Copy the token on the next site. **Do not share this token with anyone**. This is a password used for the bot to login under your account. 
+- Username: Enter your username in the username field. 
+- Token: Paste your token from the step above in the token field. 
+- Client ID: Enter a client ID (Default: ``rq2a841j8f63fndu5lnbwzwmbzamoy``) for the bot to use. This is tied to the token above. 
+- Channel: Enter the channel for the bot to join. This is your username only (ex: varixx) you do not need to add # or enter your full twitch URL. 
+
+# Description of bot settings
 
 ### **Username**
 Username used by the bot. 
