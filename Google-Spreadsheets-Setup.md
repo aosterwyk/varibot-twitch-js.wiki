@@ -1,5 +1,3 @@
-# Google Spreadsheets Setup
-
 - Go to https://console.developers.google.com/
 - Select (or create) the project next to the Google APIs logo
 
