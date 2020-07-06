@@ -8,7 +8,7 @@ The DB file will not exist on first launch. If the DB file does not exist the bo
 - **Client ID:** Enter a client ID (Default: ``rq2a841j8f63fndu5lnbwzwmbzamoy``) for the bot to use. This is tied to the token above. 
 - **Channel:** Enter the channel for the bot to join. This is your username only (ex: varixx) you do not need to add # or enter your full twitch URL. 
 
-# Settings
+# Bot Settings
 
 ## General Settings
 
