@@ -32,6 +32,8 @@ Default: `rq2a841j8f63fndu5lnbwzwmbzamoy`
 
 ## Google Spreadsheets Settings
 
+See [Google Spreadsheets Setup] for steps on setting up creds. 
+
 ### **Google Sheets Client Email**
 
 Client email used for Google Sheets login.
@@ -67,3 +69,4 @@ Sound to play after running the [!beat] command.
 Required: No
 
 [!beat]:Commands#beat
+[Google Spreadsheets Setup]:https://github.com/VariXx/varibot-twitch-js/wiki/Google-Spreadsheets-Setup
