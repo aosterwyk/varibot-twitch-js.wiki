@@ -18,7 +18,7 @@ Username used by the bot.
 Required: **Yes**
 
 ### **Token**
-OAuth token for bot account. Used to connect to chat, pubsub, and Twitch API.
+OAuth token for bot account. Used to connect to chat, pubsub, and Twitch API. See [Scopes] for required scopes and why they're needed.
 
 Required: **Yes**
 
@@ -70,3 +70,4 @@ Required: No
 
 [!beat]:Commands#beat
 [Google Spreadsheets Setup]:https://github.com/VariXx/varibot-twitch-js/wiki/Google-Spreadsheets-Setup
+[Scopes]:Scopes
