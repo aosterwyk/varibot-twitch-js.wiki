@@ -1,3 +1,4 @@
+# Service account setup 
 - Go to https://console.developers.google.com/
 - Select (or create) the project next to the Google APIs logo
 
@@ -6,7 +7,7 @@
 
 ![Creds](img/google-spreadsheets-setup/02-creds.png)
 
-- Click the service account's email address to open the service account. If you do not have a service account click the **Manage service accounts** link to create a new one.
+- Click the service account's email address to open the service account. If you do not have a service account click the **Manage service accounts** link to create a new one. Copy the service account's email address for later.
 
 ![Service Account](img/google-spreadsheets-setup/03-serviceAccount.png)
 - Click the **Add Key** button under the Keys section and click **Create key**
@@ -16,4 +17,9 @@
 
 ![Create](img/google-spreadsheets-setup/05-createPrompt.png)
 - Download and save the file to ``%appdata%\varibot`` with the filename ``googleCreds.json``. You will need to reopen the bot if it's open.
+
+# Spreadsheet setup
+- Copy (**File > Make a copy**) the [Comnpleted Games spreadsheet template](https://docs.google.com/spreadsheets/d/1JZz-7IOD2qME2uMVSkKeU76eXGjpMsUPFLSdD-uxzoA/edit?usp=sharing) to your Google Drive account.
+![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
+- Invite the service account's (created above) email address to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
 
