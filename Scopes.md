@@ -8,6 +8,10 @@ Read bit notifications in chat
 Read channel point redemptions
 - Read channel point redemptions with message
 
+## channel:edit:commercial
+Edit commercial 
+- Run ads
+
 ## channel:moderate
 Mod permissions
 - Read channel point redemptions without message 
