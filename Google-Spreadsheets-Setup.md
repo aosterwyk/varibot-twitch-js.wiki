@@ -19,7 +19,7 @@
 - Download and save the file to ``%appdata%\varibot`` with the filename ``googleCreds.json``. You will need to reopen the bot if it's open.
 
 # Spreadsheet setup
-- Copy (**File > Make a copy**) the [Comnpleted Games spreadsheet template](https://docs.google.com/spreadsheets/d/1JZz-7IOD2qME2uMVSkKeU76eXGjpMsUPFLSdD-uxzoA/edit?usp=sharing) to your Google Drive account.
+- Copy (**File > Make a copy**) the [Completed Games spreadsheet template](https://docs.google.com/spreadsheets/d/1JZz-7IOD2qME2uMVSkKeU76eXGjpMsUPFLSdD-uxzoA/edit?usp=sharing) to your Google Drive account.
 ![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
 - Invite the service account's (created above) email address to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
 
