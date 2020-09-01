@@ -23,3 +23,5 @@
 ![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
 - Invite the service account's (created above) email address to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
 
+See [Completed games spreadsheet ID on the Settings page](https://github.com/VariXx/varibot-twitch-js/wiki/Settings#completed-games-spreadsheet-id) for steps to setup the spreadsheet in the bot.
+
