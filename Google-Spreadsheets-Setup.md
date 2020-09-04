@@ -16,12 +16,14 @@
 - Select **JSON** key type and click the **create** button
 
 ![Create](img/google-spreadsheets-setup/05-createPrompt.png)
-- Download and save the file to ``%appdata%\varibot`` with the filename ``googleCreds.json``. You will need to reopen the bot if it's open.
+- Download and save the file to your computer.
+- Open the **Settings** tab in the bot
+- Click the **Save Google Creds File** button and open the file saved above.
 
 # Spreadsheet setup
 - Copy (**File > Make a copy**) the [Completed Games spreadsheet template](https://docs.google.com/spreadsheets/d/1JZz-7IOD2qME2uMVSkKeU76eXGjpMsUPFLSdD-uxzoA/edit?usp=sharing) to your Google Drive account.
 ![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
 - Invite the service account's (created above) email address to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
-
-See [Completed games spreadsheet ID on the Settings page](https://github.com/VariXx/varibot-twitch-js/wiki/Settings#completed-games-spreadsheet-id) for steps to setup the spreadsheet in the bot.
+- Open the **Settings** tab in the bot. Copy the full URL (ex: https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171) in the **Completed games spreadsheet URL** field. 
+<!-- See [Completed games spreadsheet ID on the Settings page](https://github.com/VariXx/varibot-twitch-js/wiki/Settings#completed-games-spreadsheet-id) for steps to setup the spreadsheet in the bot. -->
 

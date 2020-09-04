@@ -27,5 +27,5 @@ Read chat messages
 
 ## user:edit:broadcast
 Edit broadcasts/clips/videos 
-- Creating stream maker when running !beat 
+- Creating stream makers 
 
