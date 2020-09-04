@@ -38,7 +38,9 @@ Invite the service account's email address created above to the spreadsheet as a
 
 ![Share Spreadsheet](img/google-spreadsheets-setup/08-shareSpreadsheet.png)
 
-Open the **Settings** tab in the bot. Copy the full URL (ex: https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171) in the **Completed games spreadsheet URL** field and click **Save**. 
+Open the **Settings** tab in the bot.
+
+Copy the full URL (ex: https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171) in the **Completed games spreadsheet URL** field and click **Save**. 
 
 ![Google Spreadsheet URL](img/google-spreadsheets-setup/09-spreadsheetURL.png)
 
