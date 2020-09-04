@@ -71,7 +71,7 @@ Enter the name of the sound reward you want to use for an assigned sound. We'll 
 
 Set a cost, description, reward icon, background color and redemption limit if you want one. Click **Create**. 
 
-![Assigned reward](img\settings\11-assignedSoundReward.png)
+![Assigned reward](img/settings/11-assignedSoundReward.png)
 
 Open the **Sounds** page in the bot. Check the checkbox for the sound you want to play with the channel points reward you just created. 
 
@@ -79,11 +79,11 @@ This example will link the "mgsAlert.mp3" sound to the "MGS alert" reward.
 
 Note: The name must match the channel point reward title including spelling and spaces. It is not case sensitive. "MGS ALERT" and "mgs alERt" will work for the example below, "MGSALERT" or "MGS ALERT " will not. Make sure you do not have a space at the end of your channel reward name. 
 
-![Assigned reward bot settings](img\settings\12-assignSoundBotSettings.png)
+![Assigned reward bot settings](img/settings/12-assignSoundBotSettings.png)
 
 Click **Save** to save your settings. The page will reload and any assigned sounds will be moved to the top of the page. 
 
-![Save assigned sounds](img\settings\13-saveAssignedSounds.png)
+![Save assigned sounds](img/settings/13-saveAssignedSounds.png)
 
 
 ### **Random sound reward**
@@ -91,11 +91,11 @@ Enter **Random sound** in the **Reward name** field. The name must contain a spa
 
 Set a cost, description, reward icon, background color and redemption limit if you want one. Click **Create**. 
 
-![Random sound reward](img\settings\14-randomSoundReward.png)
+![Random sound reward](img/settings/14-randomSoundReward.png)
 
 Any sounds that do not have a channel reward assigned to them will play when this. 
 
 In the example below the sounds "4PP-Brad-Noo.mp3" and "smoke went to town.mp3" have a chance to play when redeeming the random sound reward. There is no limit to the amount of random sounds. 
 
-![Sounds list](img\settings\15-randomSoundsExample.png)
+![Sounds list](img/settings/15-randomSoundsExample.png)
 
