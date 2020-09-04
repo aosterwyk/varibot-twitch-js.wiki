@@ -66,7 +66,7 @@ Required: No -->
 
 Complete URL for the completed games spreadsheet. Used for the !beat command. 
 
-Example:`https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171`
+Example: `https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171`
 
 Required: No
 
