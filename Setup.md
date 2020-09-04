@@ -1,7 +1,6 @@
-# Setup
-![Error](img/settings/01-invalidSettings.png)
-
 The database will not exist the first time you launch the bot. The bot will start on the Settings page and show an invalid settings error. 
+
+![Error](img/settings/01-invalidSettings.png)
 
 # General settings
 ## Username
