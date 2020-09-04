@@ -13,6 +13,7 @@ Enter the username that the bot will use. In most cases you will want to use you
 Click the **Get Token** button at the bottom of the settings page
 
 ![Token](img/settings/03-tokenButton.png)
+
 This will open an external browser. Login to twitch if prompted and authorize the bot. 
 Copy the token on the next page
 
