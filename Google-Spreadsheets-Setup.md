@@ -20,6 +20,7 @@ Click the **Add Key** button under the Keys section and click **Create key**
 Select **JSON** key type and click the **create** button
 
 ![Create](img/google-spreadsheets-setup/05-createPrompt.png)
+
 Download and save the file to your computer.
 
 Open the **Settings** tab in the bot
