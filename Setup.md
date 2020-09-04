@@ -3,13 +3,13 @@
 
 The database will not exist the first time you launch the bot. The bot will start on the Settings page and show an invalid settings error. 
 
-## General settings
-### Username
+# General settings
+## Username
 Enter the username that the bot will use. In most cases you will want to use your account. 
 
 ![Username](img/settings/02-username.png)
 
-### Token
+## Token
 Click the **Get Token** button at the bottom of the settings page
 
 ![Token](img/settings/03-tokenButton.png)
@@ -22,26 +22,26 @@ Paste the token in the **Token** field on the Settings page in the bot
 
 ![Paste Token](img/settings/05-pasteToken.png)
 
-### Client ID
+## Client ID
 Use the default client ID (`rq2a841j8f63fndu5lnbwzwmbzamoy`) unless you have a reason to change it. 
 
-### Channel
+## Channel
 Enter the name of the channel that the bot will join. Enter the username only. In most cases this will be your username. You do not need the full url of your twitch channel or # before your username. 
 
 ![Channel](img/settings/06-channel.png)
 
 
-## Google Spreadsheets
+# Google Spreadsheets
 This section is used for the !beat command and is optional. Check the [Google Spreadsheets Setup](Google-Spreadsheets-Setup) page for setup steps.
 
-## Commands
+# Commands
 All commands are disabled by default. Open the **Commands** tab and check any commands you want to enable. Click **Save** to save settings. You do not need to restart the bot to enable the new commands.
 
 See the [Commands](Commands) page for command descriptions.
 
 ![Commands](img/settings/07-commands.png)
 
-## Sounds and rewards
+# Sounds and rewards
 Any sounds in the sounds directory will be added to the "random sound" channel points reward. You can link sounds to channel rewards in the **Sounds** page. 
 
 There are two types of sound rewards:
@@ -56,7 +56,7 @@ Click the **Sounds** tab link in the top navigation bar to reload the sounds lis
 
 ![Refresh Sounds Page](img/settings/09-soundsTab.png)
 
-### **Assigned ("linked") sound rewards**
+## **Assigned ("linked") sound rewards**
 
 Click the **Manage Channel Rewards** button to open the Manage Rewards & Challenges page on twitch.
 
@@ -85,7 +85,7 @@ Click **Save** to save your settings. The page will reload and any assigned soun
 ![Save assigned sounds](img/settings/13-saveAssignedSounds.png)
 
 
-### **Random sound reward**
+## **Random sound reward**
 
 Click the **Manage Channel Rewards** button to open the Manage Rewards & Challenges page on twitch.
 
