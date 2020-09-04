@@ -34,7 +34,7 @@ Copy (**File > Make a copy**) the [Completed Games spreadsheet template](https:/
 
 ![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
 
-Invite the service account's email address (created above) to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
+Invite the service account's email address created above to the spreadsheet as an **Editor** by clicking the **Share** button in the top right of the page. 
 
 ![Share Spreadsheet](img/google-spreadsheets-setup/08-shareSpreadsheet.png)
 
