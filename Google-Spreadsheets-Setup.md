@@ -42,3 +42,7 @@ Open the **Settings** tab in the bot. Copy the full URL (ex: https://docs.google
 
 ![Google Spreadsheet URL](img/google-spreadsheets-setup/09-spreadsheetURL.png)
 
+Optional: Enter the full filename (including .mp3) of the sound to play when running the !beat command. This sound must be in the sounds directory. 
+
+![Beat Game Sound](img/google-spreadsheets-setup/10-beatGameSound.png)
+
