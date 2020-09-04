@@ -101,9 +101,9 @@ Set a cost, description, reward icon, background color and redemption limit if y
 
 ![Random sound reward](img/settings/14-randomSoundReward.png)
 
-Any sounds that do not have a channel reward assigned to them will play when this. 
+Any sounds that do not have a channel reward assigned to them will play when this reward is redeemed. 
 
-In the example below the sounds "4PP-Brad-Noo.mp3" and "smoke went to town.mp3" have a chance to play when redeeming the random sound reward. There is no limit to the amount of random sounds. 
+In the example below the random sound channel points reward will play either "4PP-Brad-Noo.mp3" or "smoke went to town.mp3" when it is redeemed. There is no limit to the amount of random sounds. 
 
 ![Sounds list](img/settings/15-randomSoundsExample.png)
 
