@@ -34,7 +34,7 @@ Copy (**File > Make a copy**) the [Completed Games spreadsheet template](https:/
 
 ![Copy](img/google-spreadsheets-setup/06-makeCopy.png)
 
-Invite the service account's (created above) email address to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
+Invite the service account's email address (created above) to the spreadsheet as an **Editor**. By clicking the **Share** button in the top right of the page. 
 
 ![Share Spreadsheet](img/google-spreadsheets-setup/08-shareSpreadsheet.png)
 
@@ -45,4 +45,6 @@ Open the **Settings** tab in the bot. Copy the full URL (ex: https://docs.google
 Optional: Enter the full filename (including .mp3) of the sound to play when running the !beat command. This sound must be in the sounds directory. 
 
 ![Beat Game Sound](img/google-spreadsheets-setup/10-beatGameSound.png)
+
+Make sure the [!beat command](Commands#beat) is enabled in the [Commands page](Commands). 
 
