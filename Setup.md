@@ -3,7 +3,7 @@
 
 The database will not exist the first time you launch the bot. The bot will start on the Settings page and show an invalid settings error. 
 
-## General setitngs
+## General settings
 ### Username
 Enter the username that the bot will use. In most cases you will want to use your account. 
 
@@ -14,20 +14,19 @@ Click the **Get Token** button at the bottom of the settings page
 
 ![Token](img/settings/03-tokenButton.png)
 
-This will open an external browser. Login to twitch if prompted and authorize the bot. 
-Copy the token on the next page
+This will open an external browser. Login to twitch if prompted and authorize the bot. Copy the token on the next page.
 
 ![Copy Token](img/settings/04-copyToken.png)
 
-Paste the token in the **Token** field on the Settings page
+Paste the token in the **Token** field on the Settings page in the bot
 
 ![Paste Token](img/settings/05-pasteToken.png)
 
 ### Client ID
-The default client ID (`rq2a841j8f63fndu5lnbwzwmbzamoy`) unless you have a reason to change it. 
+Use the default client ID (`rq2a841j8f63fndu5lnbwzwmbzamoy`) unless you have a reason to change it. 
 
 ### Channel
-Enter the channel name that the bot will join. Enter your username only. In most cases this will be the same value as username. You do not need the full url of your twitch channel or # before your username. 
+Enter the name of the channel that the bot will join. Enter the username only. In most cases this will be your username. You do not need the full url of your twitch channel or # before your username. 
 
 ![Channel](img/settings/06-channel.png)
 
@@ -43,30 +42,29 @@ See the [Commands](Commands) page for command descriptions.
 ![Commands](img/settings/07-commands.png)
 
 ## Sounds and rewards
-Any sounds in the sounds directory will be added to the "Random sound" reward. You can link sounds to channel rewards in the **Sounds** page. 
+Any sounds in the sounds directory will be added to the "random sound" channel points reward. You can link sounds to channel rewards in the **Sounds** page. 
 
 There are two types of sound rewards:
 - **Assigned (or "linked") sounds**: These sounds are assigned to a specific channel point reward and will only play when the assigned channel points reward is redeemed. 
 - **Random sounds**: Any unassigned sounds in the sound folder will be randomly played when the "random sound" channel points reward is redeemed. 
-- **Beat game sound**: Played when running the !beat command
 
-This page will be blank if you have not copied any sounds to the sounds folder. Click the **Open sounds folder** button to open the sounds folder. Copy any sounds you want to use (for any reward type) to this directory.
+This page will be blank if you have not copied any sounds to the sounds folder. Click the **Open sounds folder** button to open the sounds folder. Copy any sounds you want to use (for either reward type) to this directory.
 
 ![Open Sounds Folder](img/settings/08-openSoundsFolder.png)
 
-Click the **Sounds** tab link in the top navigation bar to reload the sounds after copying sounds to the sounds directory.
+Click the **Sounds** tab link in the top navigation bar to reload the sounds list after copying sounds to the sounds directory.
 
 ![Refresh Sounds Page](img/settings/09-soundsTab.png)
 
+### **Assigned ("linked") sound rewards**
+
 Click the **Manage Channel Rewards** button to open the Manage Rewards & Challenges page on twitch.
 
-Note: this button will not work if you haven't entered a channel in the settings page. Make sure to setup [general settings](#general-settings) first.
+Note: This button will not work if you haven't entered a channel in the settings page. Make sure to setup [general settings](#general-settings) first.
 
 Click the **Add New Custom Reward** button. 
 
 ![Add Custom Reward](img/settings/10-addCustomReward.png)
-
-### **Assigned ("linked") sound rewards**
 
 Enter the name of the sound reward you want to use for an assigned sound. We'll use "MGS alert" in this example below. The name can contain spaces.
 
@@ -88,6 +86,15 @@ Click **Save** to save your settings. The page will reload and any assigned soun
 
 
 ### **Random sound reward**
+
+Click the **Manage Channel Rewards** button to open the Manage Rewards & Challenges page on twitch.
+
+Note: This button will not work if you haven't entered a channel in the settings page. Make sure to setup [general settings](#general-settings) first.
+
+Click the **Add New Custom Reward** button. 
+
+![Add Custom Reward](img/settings/10-addCustomReward.png)
+
 Enter **Random sound** in the **Reward name** field. The name must contain a space. It is not case sensitive. 
 
 Set a cost, description, reward icon, background color and redemption limit if you want one. Click **Create**. 
