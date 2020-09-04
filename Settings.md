@@ -32,9 +32,9 @@ Default: `rq2a841j8f63fndu5lnbwzwmbzamoy`
 
 ## Google Spreadsheets Settings
 
-See [Google Spreadsheets Setup] for steps on setting up creds. 
+See [Google Spreadsheets Setup] for steps on setting up Google Spreadsheets and Google service account. 
 
-### **Google Sheets Client Email**
+<!-- ### **Google Sheets Client Email**
 
 Client email used for Google Sheets login.
 
@@ -59,6 +59,14 @@ Required: No
 Worksheet ID of spreadsheet. This can be found in the URL after the spreadsheet ID (`https://docs.google.com/spreadsheets/d/<spreadsheet ID>/edit#gid=<worksheet ID>`) when viewing the worksheet.
 
 Example: In the url `https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171`, the worksheet ID is `1081070171`.
+
+Required: No -->
+
+### **Completed games spreadsheet URL**
+
+Complete URL for the completed games spreadsheet. Used for the !beat command. 
+
+Example:`https://docs.google.com/spreadsheets/d/1sAjqGOPH3fosstrF-mBFqMA8Bv5WCpz-wFFDnV_5k6U/edit#gid=1081070171`
 
 Required: No
 
