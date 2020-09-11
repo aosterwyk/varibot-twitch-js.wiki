@@ -23,6 +23,18 @@ Select **JSON** key type and click the **create** button
 
 Download and save the file to your computer.
 
+Open the **APIs & Services Library** in the Google developer dashboard
+
+![API Library](img/google-spreadsheets-setup/11-projectAPIs.png)
+
+Search for **Sheets**
+ 
+![Sheets Search](img/google-spreadsheets-setup/12-sheetsSearch.png)
+
+Click **Enable** to enable the Sheets API
+
+![Sheets API](img/google-spreadsheets-setup/13-enableSheets.png)
+
 Open the **Settings** tab in the bot
 
 Click the **Save Google Creds File** button and open the .json file saved above.
